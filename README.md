@@ -19,3 +19,6 @@ This is a browser prototype, not a full neural-network training platform. No aut
 
 ## Desktop roadmap
 Move persistent media and datasets to a filesystem-backed store; add a Python/PyTorch training service with architecture-specific adapters, ONNX inference, automatic annotation, session-level dataset splits, real held-out video evaluation, and versioned model artifacts. Keep the browser UI and JSON contracts reusable.
+
+## Video clipping
+Open Video clipping, select a source, mark start/end, label and queue clips, then export individual MP4s and a JSON manifest. FFmpeg.wasm loads on demand from a pinned CDN. Accurate mode re-encodes; fast mode copies streams and may start at a keyframe. Resolution changes apply only to accurate mode. The browser prototype limits inputs to 500 MiB; available memory may impose a lower practical limit. Native FFmpeg is planned for desktop. Browser playback depends on source codec support.
