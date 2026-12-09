@@ -22,3 +22,6 @@ Move persistent media and datasets to a filesystem-backed store; add a Python/Py
 
 ## Video clipping
 Open Video clipping, select a source, mark start/end, label and queue clips, then export individual MP4s and a JSON manifest. FFmpeg.wasm loads on demand from a pinned CDN. Accurate mode re-encodes; fast mode copies streams and may start at a keyframe. Resolution changes apply only to accurate mode. The browser prototype limits inputs to 500 MiB; available memory may impose a lower practical limit. Native FFmpeg is planned for desktop. Browser playback depends on source codec support.
+
+## Visual pipelines and demo media (v0.3)
+Pipeline includes draggable nodes, typed connections, cycle rejection, editable settings, freeze flags, three presets, and JSON import/export. It defines graphs only; actual model execution and tensor-shape validation are not implemented. The built-in sample library generates original synthetic basketball stills and six-second animated videos from repository source (`samples.js`). These are illustrations, not real athlete photographs or training benchmarks. Video generation uses canvas capture and MediaRecorder; browser codec support varies. Use the examples in Dataset & annotation and Video clipping.
